@@ -16,12 +16,9 @@ A simple Todo App built using React with features like add, edit, delete, and ma
 - JavaScript
 - CSS / Tailwind CSS
 
-## ⚡ Run Project
 
-```bash
-npm install
-npm run dev
-```
+
+
 
 ## 📚 React Concepts Used
 
